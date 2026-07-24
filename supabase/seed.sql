@@ -1,0 +1,2 @@
+-- Intentionally empty. Production-like accounts should be created through
+-- Supabase Auth so the profile synchronization trigger is exercised.
